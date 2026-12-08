@@ -6,11 +6,5 @@ After each work:
 - save it as v5_XX (XX = Clear name of main modification)
 - short description of the work done
 
-- sim_main_v5_ALL_PICK_AND_PLACE: all the pick and place mouvements 
-- sim_main_v5: current working file
-   
-What is left: Meshing
--    a ghost_tank is available under the table A if needed
--    the sequence is good however we can't use wait so we need to do with signals. That's why you'll have to implement signal since the R1 robot can't release the    part directly, it needs to wait the R2 to mesh a first point.
-- so there are 2 meshing points to do ( 1 for inpipe, 1 for outpipe) and 2 complete mesh (1 for inpipe, 1 for outpipe)
-- plus the video 
+- sim_main_v7_FIXES_WITH_CLASHES_AND_BOUNDS: file that was used for the video
+- sim_main_v7: current working file
